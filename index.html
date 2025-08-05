@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+
+<body>
+    
+    <header>
+        <h1>Dinesh babu S</h1>
+        <h4 class="one-line">Web developer</h4>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#experience">Experience </a></li>
+            <li><a href="#education">Education </a></li>
+            <li><a href="#certification">Certification </a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#contact-me">Contact me </a></li>
+            <li><a href="#admin-login" onclick="showAdminLogin()">Admin Login</a></li>
+        </ul>
+    </nav>
+    <button id="switch-theme">Toggle Theme</button>
+    <main>
+        <section class="section-style" id="experience">
+            <h2 class=""> Experience </h2>
+
+            <div>
+                <h3>Athiran Studio</h3>
+                <p>Photographer</p>
+            </div>
+        </section>
+        <section class="section-style" id="education">
+            <h2> Education </h2>
+
+            <div>
+                <h3>BCA - Madurai kamaraj university </h3>
+                <p> 2025</p>
+            </div>
+
+            <div>
+                <h3>High School - RC Natham,Dindigul</h3>
+                <p> 2022</p>
+            </div>
+        </section>
+        <section class="section-style" id="certification">
+            <div>
+                <h2>Certification</h2>
+                <p>Senior Typewritting - English</p>
+                </div>
+        </section>
+        <section class="section-style" id="hobbies">
+            <div>
+                <h2>Hobbies</h2>
+                <p>Driving</p>
+            </div>
+        </section>
+        <section class="section-style" id="contact-me">
+
+            <h2> Contact Me </h2>
+
+            <form id="contact-me-form">
+                <div>
+                    <label> Name: </label>
+                    <input type="text" placeholder="Enter name." id="name"></input>
+                </div>
+
+                <div>
+                    <label> Email: </label>
+                    <input type="email" placeholder="Enter email." id="email"></input>
+                </div>
+
+                <div>
+                    <label> Message: </label>
+                    <textarea placeholder="Enter your message here..." id="msg"></textarea>
+                </div>
+
+                <button> Send </button>
+            </form>
+        </section>
+        <section class="section-style" id="admin-login"> <!--Container tag-->
+
+            <h2> Admin Login </h2>
+
+            <form id="admin-form">
+                <div>
+                    <label> Username: </label>
+                    <input type="text" placeholder="Enter Username." id="usrnme"></input>
+                </div>
+
+                <div>
+                    <label> Password: </label>
+                    <input type="password" placeholder="Enter password" id="pwd"></input>
+                </div>
+
+                <button>Submit</button>
+
+            </form>
+
+        </section>
+        <section class="section-style" id="user-responses">
+      <h2> User Responses </h2>
+      <div id="user-messages">
+        
+        
+        </div>
+</section>
+         
+        </main>
+        <script src="./script.js"></script>
+</body>
+
+</html>
